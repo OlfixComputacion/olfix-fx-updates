@@ -1,11 +1,11 @@
 {
-    "version":  "5.6.1",
-    "releaseDate":  "2026-12-13",
-    "downloadUrl":  "https://github.com/OlfixComputacion/olfix-fx-updates/releases/download/v5.6.1/OlfixFX-v5.6.1.zip",
-    "releaseNotes":  "* Cambio: Backing Track: la pista entra en el último tiempo de la cuenta — el último click de la cuenta regresiva ahora es el primer tiempo de la canción: con 4 clicks suenan 3 y en el 4.º arranca la pista (antes sonaban los 4 y la pista entraba un tiempo después). TEST sigue haciendo sonar todos.\n* Cambio: Backing Track: abrir con un click — sin archivo cargado, un click en la pantalla negra abre el selector de archivos (además de arrastrarlo o usar ABRIR...).",
-    "releaseNotes_en":  "* Change: Backing Track: the track comes in on the last count-in beat — the last count-in click is now the song\u0027s first beat: with 4 clicks, 3 play and the track starts on the 4th (before, all 4 played and the track came in one beat later). TEST still plays them all.\n* Change: Backing Track: open with a click — with no file loaded, clicking the black screen opens the file chooser (besides dragging the file or using OPEN...).",
+    "version":  "5.6.2",
+    "releaseDate":  "2026-12-14",
+    "downloadUrl":  "https://github.com/OlfixComputacion/olfix-fx-updates/releases/download/v5.6.2/OlfixFX-v5.6.2.zip",
+    "releaseNotes":  "* Cambio: Ícono nuevo — el programa ahora se identifica con un pedal de efectos naranja (perillas, LED y pulsador) sobre fondo oscuro, en lugar de la guitarra criolla; se ve nítido también en tamaño chico (barra de tareas). El mismo pedal reemplaza a la \"O\" naranja en las barras de título y en la pantalla de carga, y el actualizador (Olfix Updater) usa el pedal con una flecha verde de descarga.",
+    "releaseNotes_en":  "* Change: New icon — the program is now identified by an orange effects pedal (knobs, LED and footswitch) on a dark background instead of the acoustic guitar; it stays sharp at small sizes too (taskbar). The same pedal replaces the orange \"O\" in the title bars and on the loading screen, and the updater (Olfix Updater) uses the pedal with a green download arrow.",
     "minRequiredVersion":  "0.0.0",
-    "sha256":  "5bf2e30a5eeb6a1333192029d01b9a00483321fa63689b1d89a70a3535bbc081",
-    "size":  12214328,
-    "signature":  "vWyMYJP8VV/uYlrAj9/22ApubVBwOiANM8yQ62ao8yEDvbcTdzLtmRuP4UgE1usemNK9LiDiqzxw43NvCkl+G4kZGUdDBcFS661uwcu2+VzjG/T/VGVv4lpiVIoHt6+/rDjYy5HWbfrAeh1N5Pt+LprG/Y1To4dfV2XiQI3eEw/ppa0Yd+QChwqFigYrlk2CgOKZYLYk2SDyFiCeK7t6638M03r9009L68o90p4pOX09P9XK9bhEsf+1eecxv2IGDZTTsLpcaqCcxzCyS/5lz5zsM62+EdBi+LNNFs+vKObbHKAqwmuOvJkJ4CyhDXDHtu3pvylf9cQOPM1aEpPfpuiU2EMl4zd32SQwI9381eP0gampDh/FFCZ7X8sWQeiCZt59Jth0MlzEtzF8oQIFsGfSsOOR4PZwBP6r5tNa8lSPkoBNuaXn3bynj5d8LiR9C5lmCY+dKaAKw1WFMsKFamzyiSf4vYLfL2ylWMNqDB1B26UM/JUGQo0/QwpqroUQ"
+    "sha256":  "5e2a2e5e6b15993f97b2cab392053bcd995ab9bd4f49f9c2b35c286951e33cbf",
+    "size":  12415460,
+    "signature":  "bXChOZDUS1W7aa8tQBC5QTSP9PPgpwonbofw8cOci47ozgnBYBlPI5Ct+pBNg/cVl8AxK32oktAYlM49gP/w3kckxFZiDYj5F+AWws9PRum5ACG4zrVIoCGjadL9Qokfc8wLcZYOb/VtEZhOj3gGRV8GCzfbuky22Eq3fIRCXWyckzrtabJLrr/De96+ts1RYsjciyqtfxk18l/6+xCrVRQVZS54kenHNmLXM271n7JI4JWPf/FuHeX2f0eO+NdNF67VnEoNAxAJq9JE4gu0/IuRuk9HqSrASVXzEJg0Yrad3G42H7GITYxEPy+ZHE5xmNvKnTfKjPzZmEG7hyCWpzjJQyS6hFkW9t9S1NuAAWyP5abOv7s/Tj/emGMoewuBJyMwy7Eu6sxU8h+d9an58/D8oZwCDs0SAXIRfhBjtRBh3DTrzsGeSn0Y8prDcHXt1ylnJ/n9hdTkJI1rzFFI8+txYjqs6k5ZSH6BbbT70bTX0qjC8b3C+0wJ4GVQGODN"
 }
